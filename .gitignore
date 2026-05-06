@@ -1,0 +1,40 @@
+# Dependencies
+node_modules
+
+# Build artifacts
+build
+dist
+*.tsbuildinfo
+
+# Test / cache output
+coverage
+.cache
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# TonConnect session state (NEVER commit — contains wallet session keys)
+temp
+.temp
+.tonconnect
+*.tonconnect*
+
+# Editors / IDEs
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
