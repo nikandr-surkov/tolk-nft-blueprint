@@ -1,3 +1,5 @@
+![Tolk NFT Blueprint — Production-ready NFT smart contracts on TON, written in Tolk language](.github/assets/tolk-nft-banner.jpg)
+
 # Tolk NFT (Collection + Item) — TON Blueprint Guide
 
 This repo is a complete, working NFT implementation on TON:
